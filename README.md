@@ -173,10 +173,12 @@ Gemini calls in quiz generation / Compass AI).
    `requirements.txt`) makes SQLModel/SQLAlchemy talk to it with no model code
    changes. `seed_service.py` checks for existing users before creating them, so
    the three demo accounts seed safely on a fresh Postgres database too.
+   
 2. **Set environment variables** in the Vercel project dashboard (values in
    `.env` are not deployed): `SECRET_KEY` (don't ship the dev default),
    `DATABASE_URL`, `GEMINI_API_KEY`, `IGOT_MODE`, and `CORS_ORIGINS` (set to your
    deployed origin instead of `*` once you have one).
+   
 3. **Deploy** by connecting the Git repo in the Vercel dashboard, or via the CLI:
 ```bash
    npm i -g vercel
